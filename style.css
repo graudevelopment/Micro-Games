@@ -1,0 +1,168 @@
+body{
+background-image: url(images/bg.png);
+background-position: center center;
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+font-family:Arial;
+margin: 0;
+}
+.btn-gamebar {
+    height: 60px;
+width:300px;
+padding:20px;
+margin:20px;
+background: #ffae00;
+border: none;
+outline-style: none;
+border-radius:50px;
+transition: all .7s;
+cursor: pointer;
+}
+.btn-gamebar:hover {
+height: 90px;
+transition: .7s;
+}
+.btn-gamebar span{
+ color: black;
+font-size: 20px;
+transition: .7s
+}
+
+.btn-gamebar span::after{
+
+opacity:0 ;
+content: "\00bb";
+transition: .7s;
+}
+
+.btn-gamebar:hover span::after{
+opacity: 1;
+margin-left: 10px;
+}
+a {
+    text-decoration: none;
+    color:black;
+}
+header{
+display: flex;
+min-height: 70px;
+background-color:#00c3ff;
+justify-content: space-between;
+align-items: center;
+padding: 10px;
+border-radius: 30px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+
+.logo img{
+    height: 100px;
+    align-items: center;
+    margin-right: 10px;
+     transition: all .7s;
+}
+.logo img:hover{
+    height: 120px;
+   transition: .7s;
+}
+
+nav a{
+font-weight: 600;
+padding-right: 10px;
+}
+nav a:hover{
+color: #50390d;
+padding-top: 20px;
+}
+
+@media (max-width:700px){
+    header{
+    flex-direction: column;
+    }
+
+    nav{
+        padding: 10px 0px;
+    }
+}
+
+.game-image {
+    padding:2px;
+    margin: 2px;
+    height: 200px;
+    border-radius:20px;
+transition: all .7s;
+}
+
+.game-image:hover {
+    object-fit: cover;
+height: 225px;
+border-radius: 50px;
+transition: .7s;
+}
+
+.game-1-title{
+width:350px;
+padding:20px;
+margin:20px;
+background: #ffae00;
+border: none;
+outline-style: none;
+border-radius:50px;
+transition: all .10s;
+cursor: pointer;
+
+}
+
+.game-1-title span {
+     color: black;
+font-size: 30px;
+transition: .10s
+}
+
+.game-2-title{
+width:350px;
+padding:20px;
+margin:20px;
+background: #ffae00;
+border: none;
+outline-style: none;
+border-radius:50px;
+transition: all .10s;
+cursor: pointer;
+
+}
+
+.game-2-title span {
+     color: black;
+font-size: 30px;
+transition: .10s
+}
+.texto-nosotros{
+    height: 99px;
+background-color: rgb(12, 14, 26);
+border-radius: 10px;
+margin-left: 10px;
+margin-right: 750px;
+}
+.texto-nosotros-fuente{
+    margin-bottom: 90;
+    margin: 50;
+    font-size: 20;
+    color:#eee;
+}
+
+.logo-dev{
+    margin-left: 50px;
+    height: 200px;
+    border-radius: 100px;
+    transition: all .7s;
+}
+.logo-dev:hover{
+    height: 250;
+    transition: .7s;
+}
